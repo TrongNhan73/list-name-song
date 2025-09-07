@@ -1,0 +1,54 @@
+<!DOCTYPE html5>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Song List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Song List</h1>
+      <div>
+        <button id="googleSignInBtn">Sign in with Google</button>
+        <button id="signOutBtn" class="hidden">Sign out</button>
+      </div>
+    </header>
+
+    <section id="app" class="card hidden">
+  <div id="controlsBar" class="sticky-container">
+    <div class="controls">
+      <div class="control-card">
+        <label for="songInput" class="control-label">Add Song</label>
+        <div class="input-with-button">
+          <span class="input-icon">+</span>
+          <input id="songInput" placeholder="Enter a song name..." aria-label="Song name" />
+          <button id="addBtn" class="primary">Add</button>
+        </div>
+        <small class="hint">Examples: “Hello”, “Shape of You”</small>
+      </div>
+
+      <div class="control-card">
+        <label for="searchInput" class="control-label">Search</label>
+        <div class="input-with-icon">
+          <span class="input-icon">🔎</span>
+          <input id="searchInput" placeholder="Search songs..." aria-label="Search songs" />
+          <button id="clearSearchBtn" class="ghost" aria-label="Clear search">Clear</button>
+        </div>
+        <small class="hint">Type to filter instantly</small>
+      </div>
+    </div>
+  </div>
+
+  <ul id="songList"></ul>
+</section>
+
+    <section id="emptyState" class="card hidden">
+      <p class="empty">No songs saved yet.</p>
+    </section>
+
+    <div id="spinner" class="spinner-overlay"><div class="spinner"></div></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
