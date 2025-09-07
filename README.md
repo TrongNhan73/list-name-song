@@ -33,6 +33,8 @@ A minimal, production-ready web app to save song titles with Google Sign-In. Fea
 - GitHub Pages documentation:
     - https://docs.github.com/pages
     - https://docs.github.com/pages/getting-started-with-github-pages/creating-a-github-pages-site
+ 
+[![View on GitHub Pages](https://img.shields.io/badge/View%20Demo-GitHub%20Pages-blue)](https://trongnhan73.github.io/list-name-song/)
 
 ## Data Model
 
